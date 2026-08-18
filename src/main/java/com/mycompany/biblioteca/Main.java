@@ -103,4 +103,21 @@ public class Main {
         System.out.println("Cliente no encontrado.");
     }
 
+    static void eliminarCliente() {
+        System.out.println("=== ELIMINAR CLIENTE ===");
+
+        System.out.print("Ingrese el documento del cliente a eliminar: ");
+        String documento = sc.nextLine();
+
+        for (Cliente cliente : clientes) {
+            if (cliente.getDocumento().equals(documento)) {
+                clientes.remove(cliente);
+                System.out.println("Cliente eliminado correctamente.");
+                return;
+            }
+        }
+
+        System.out.println("Cliente no encontrado.");
+    }
+
 }
