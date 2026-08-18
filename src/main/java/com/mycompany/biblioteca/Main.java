@@ -74,4 +74,33 @@ public class Main {
         System.out.println("Cliente no encontrado.");
     }
 
+    static void actualizarCliente() {
+        System.out.println("=== ACTUALIZAR CLIENTE ===");
+
+        System.out.print("Ingrese el documento del cliente a actualizar: ");
+        String documento = sc.nextLine();
+
+        for (Cliente cliente : clientes) {
+            if (cliente.getDocumento().equals(documento)) {
+
+                System.out.print("Nuevo nombre: ");
+                cliente.setNombre(sc.nextLine());
+
+                System.out.print("Nuevo apellido: ");
+                cliente.setApellido(sc.nextLine());
+
+                System.out.print("Nueva edad: ");
+                cliente.setEdad(Integer.parseInt(sc.nextLine()));
+
+                System.out.print("Nuevo código de cliente: ");
+                cliente.setCodigoCliente(Integer.parseInt(sc.nextLine()));
+
+                System.out.println("Cliente actualizado correctamente.");
+                return;
+            }
+        }
+
+        System.out.println("Cliente no encontrado.");
+    }
+
 }
