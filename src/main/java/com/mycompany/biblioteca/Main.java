@@ -44,4 +44,17 @@ public class Main {
         System.out.println("Cliente creado correctamente.");
     }
 
+    static void listarClientes() {
+        System.out.println("=== LISTA DE CLIENTES ===");
+
+        if (clientes.isEmpty()) {
+            System.out.println("No hay clientes registrados.");
+            return;
+        }
+
+        for (Cliente cliente : clientes) {
+            System.out.println(cliente);
+        }
+    }
+
 }
