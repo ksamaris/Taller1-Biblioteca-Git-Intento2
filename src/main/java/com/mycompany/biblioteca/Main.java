@@ -1,16 +1,47 @@
-/*
- * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
- */
-
 package com.mycompany.biblioteca;
 
-/**
- *
- * @author ESTUDIANTES
- */
+import java.util.ArrayList;
+import java.util.Scanner;
+
 public class Main {
 
+    static ArrayList<Cliente> clientes = new ArrayList<>();
+    static Scanner sc = new Scanner(System.in);
+
     public static void main(String[] args) {
-        System.out.println("Hello World!");
+
+        // Aquí irá el menú (Fase 8)
     }
+
+    static void crearCliente() {
+        System.out.println("=== CREAR CLIENTE ===");
+
+        System.out.print("Nombre: ");
+        String nombre = sc.nextLine();
+
+        System.out.print("Apellido: ");
+        String apellido = sc.nextLine();
+
+        System.out.print("Documento: ");
+        String documento = sc.nextLine();
+
+        System.out.print("Edad: ");
+        int edad = Integer.parseInt(sc.nextLine());
+
+        System.out.print("Código del cliente: ");
+        int codigoCliente = Integer.parseInt(sc.nextLine());
+
+        Cliente cliente = new Cliente(
+                nombre,
+                apellido,
+                documento,
+                edad,
+                codigoCliente
+        );
+
+        clientes.add(cliente);
+
+        System.out.println("Cliente creado correctamente.");
+    }
+
 }
