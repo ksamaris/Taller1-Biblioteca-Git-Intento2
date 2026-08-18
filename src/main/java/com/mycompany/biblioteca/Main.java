@@ -57,4 +57,21 @@ public class Main {
         }
     }
 
+    static void buscarCliente() {
+        System.out.println("=== BUSCAR CLIENTE ===");
+
+        System.out.print("Ingrese el documento del cliente: ");
+        String documento = sc.nextLine();
+
+        for (Cliente cliente : clientes) {
+            if (cliente.getDocumento().equals(documento)) {
+                System.out.println("Cliente encontrado:");
+                System.out.println(cliente);
+                return;
+            }
+        }
+
+        System.out.println("Cliente no encontrado.");
+    }
+
 }
